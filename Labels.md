@@ -1,0 +1,14 @@
+##Etiquetas
+| Nombre      | Descripción
+| :-------------: |:-------------
+| _feature_| Utilice esta etiqueta para solicitar una **nueva** funcionalidad, característica o visualización: mejoras, ajustes mayores, refactorización de código.
+| _bug_| Utilice esta etiqueta **siempre** acompañada de una [[etiqueta de alerta|https://github.com/SIB-Colombia/CBC/wiki/Labels#etiquetas-de-alerta]] para reportar visualizaciones o comportamientos confusos o incorrectos de la plataforma o proceso. 
+| _duplicate_ | Utilice esta etiqueta para señalar que el _issue_ es un duplicado de otra solicitud, pregunta o tarea. Luego de usarlo dirija en un comentario al _issue_ original. 
+| _question_| Utilice esta etiqueta para realizar una pregunta o solicitar una tarea y **no para solicitar o reportar características**.|
+
+##Etiquetas de alerta
+| Nombre      | Descripción
+| :-------------: |:-------------
+| _A1_| El _issue_ reporta perdida de datos, errores significativos y caída de procesos cruciales que hacen que el sistema no responda.
+| _A2_| El _issue_ reporta funcionalidad incorrecta o ausente y en general todo lo que lleve a una experiencia de usuario confusa.
+| _A3_ | El _issue_ reporta errores de visualización, formato y ortografía que pueden ser vistos por **todos** los usuarios. 
