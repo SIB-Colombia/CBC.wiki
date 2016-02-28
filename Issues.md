@@ -19,6 +19,4 @@
 
 <img src='https://raw.githubusercontent.com/wiki/SIB-Colombia/CBC/wiki-docs/images/resolve.png'/>
 
-#Example
-
 
