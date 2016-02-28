@@ -7,7 +7,7 @@
 3. @members if needed.
 4. In as much detail as possible describe the problem, question, help or task to be addressed.
 5. Attach a picture if needed, please don't be lazy.
-6. Always assing the proper labels following the CBC wiki [[guide|https://github.com/SIB-Colombia/CBC/wiki/Labels]].
+6. Always assing the proper labels following the [[labels guide|https://github.com/SIB-Colombia/CBC/wiki/Labels]].
 7. Only if you're aware of the milestone please assign it.
 
 <img src='https://raw.githubusercontent.com/wiki/SIB-Colombia/CBC/wiki-docs/images/submit.png'/>
