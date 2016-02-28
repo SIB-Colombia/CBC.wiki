@@ -12,3 +12,13 @@
 | _A1_| **CRITICA** - El _issue_ reporta perdida de datos, errores significativos y caída de procesos cruciales que hacen que el sistema no responda.
 | _A2_| **ALTA** - El _issue_ reporta funcionalidad incorrecta o ausente y en general todo lo que lleve a una experiencia de usuario confusa.
 | _A3_ | **MEDIA** - El _issue_ reporta errores de visualización, formato y ortografía que pueden ser vistos por **todos** los usuarios. 
+
+##Etiquetas de cumplimiento
+| Nombre      | Descripción
+| :-------------: |:-------------
+| _minor_| Fue un cambio de esfuerzo menor, cambios en menos de 64 lineas o menos de 8 _core lines_.
+| _medium_| Fue un cambio de esfuerzo medio, cambios en menos de 256 lineas o menos de 64 _core lines_.
+| _master_ | Fue un cambio de esfuerzo alto, cambios en más de 256 lineas o más de 64 _core lines_.
+| _wontfix_ | El _issue_ no se puede resolver. Se necesita una revisión especializada a fondo.
+
+
