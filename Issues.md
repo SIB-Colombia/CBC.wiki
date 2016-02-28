@@ -10,14 +10,14 @@
 6. Always assing the proper labels following the CBC wiki [[guide|https://github.com/SIB-Colombia/CBC/wiki/Labels]].
 7. Only if you're aware of the milestone please assign it.
 
-<img src='https://github.com/SIB-Colombia/CBC/wiki/imagenes/submit.png' />
+<img src='https://github.com/SIB-Colombia/CBC/wiki/imagenes/submit.png'/>
 
 ###Resolve
 
 * If can't be done explain in as much detail as possible, in a reasonable time before the milestone deadline.
 * Don't close an issue when finished, just assing the check label and move the issue to the pile "tested and done".
 
-<img src='https://github.com/SIB-Colombia/CBC/wiki/imagenes/resolve.png' />
+<img src='https://github.com/SIB-Colombia/CBC/wiki/imagenes/resolve.png'/>
 
 #Example
 
