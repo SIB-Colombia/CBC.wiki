@@ -1,4 +1,4 @@
-##Ususal
+##Usual
 | Nombre      | Descripción
 | :-------------: |:-------------
 | _feature_| Utilice esta etiqueta para solicitar una **nueva** funcionalidad, característica o visualización: mejoras, ajustes mayores, refactorización de código.
