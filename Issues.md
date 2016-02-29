@@ -3,7 +3,7 @@
 ###Submit
 
 1. Title the issue in a direct, informative and short way.
-2. Write down the browser used, e.g. "browser:firefox", "browser:safari", etc...
+2. Write down the browser used, e.g. "browser:firefox", "browser:safari".
 3. @members if needed.
 4. In as much detail as possible describe the problem, question, help or task to be addressed.
 5. Attach a picture if needed, please don't be lazy.
