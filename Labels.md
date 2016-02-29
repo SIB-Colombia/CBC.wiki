@@ -9,7 +9,7 @@
 ##Alert
 | Nombre      | Descripción
 | :-------------: |:-------------
-| _A1_| **CRITICA** - El _issue_ reporta perdida de datos, errores significativos y caída de procesos cruciales que hacen que el sistema no responda. **Debe ser prioridad inmediata y resolverse de inmediato**.
+| _A1_| **CRITICA** - El _issue_ reporta perdida de datos, errores significativos y caída de procesos cruciales que hacen que el sistema no responda. **Debe ser prioridad inmediata**.
 | _A2_| **ALTA** - El _issue_ reporta funcionalidad incorrecta o ausente y en general todo lo que lleve a una experiencia de usuario confusa.
 | _A3_ | **MEDIA** - El _issue_ reporta errores de visualización, formato y ortografía que pueden ser vistos por **todos** los usuarios. 
 
