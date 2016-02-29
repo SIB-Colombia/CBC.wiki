@@ -14,8 +14,8 @@
 
 ###Resolve
 
-* If can't be done explain in as much detail as possible, in a reasonable time before the milestone deadline.
-* Don't close an issue when finished, just assign the _check label_ and move the issue to the pile "tested and done".
+* If can't be done explain **in as much detail as possible**, in a reasonable time before the milestone deadline.
+* **Don't close an issue** when finished, just assign the _check label_ and move the issue to the pile "tested and done".
 
 <img src='https://raw.githubusercontent.com/wiki/SIB-Colombia/CBC/wiki-docs/images/resolve.png'/>
 
