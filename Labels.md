@@ -4,7 +4,7 @@
 | _feature_| Utilice esta etiqueta para solicitar una **nueva** funcionalidad, característica o visualización: mejoras, ajustes mayores, refactorización de código.
 | _bug_| Utilice esta etiqueta **siempre** acompañada de una [[etiqueta de alerta|https://github.com/SIB-Colombia/CBC/wiki/Labels#alert]] para reportar visualizaciones o comportamientos confusos o incorrectos de la plataforma o proceso. 
 | _duplicate_ | Utilice esta etiqueta para señalar que el _issue_ es un **duplicado** y puede resolverse con otras solicitud, pregunta o tarea. Luego de usarlo dirija en un comentario al _issue_ original. 
-| _question_| Utilice esta etiqueta para realizar una pregunta o solicitar una tarea y **no para solicitar o reportar características**.|
+| _question_| Utilice esta etiqueta para realizar una pregunta, informar un evento o solicitar una tarea y **no para solicitar o reportar características**.|
 
 ##Alert
 | Nombre      | Descripción
