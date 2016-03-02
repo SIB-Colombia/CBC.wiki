@@ -1,6 +1,6 @@
 #How to?
 
-###Submit
+###If you want to submit 
 
 1. Title the issue in a direct, informative and short way.
 2. Write down the browser used, e.g. "browser:firefox", "browser:safari".
@@ -12,7 +12,7 @@
 
 <img src='https://raw.githubusercontent.com/wiki/SIB-Colombia/CBC/wiki-docs/images/submit.png'/>
 
-###Resolve
+###If you want to resolve
 
 * If can't be done explain **in as much detail as possible**, in a reasonable time before the milestone deadline.
 * **Don't close an issue** when finished, just assign the _check label_ and move the issue to the pile "tested and done".
