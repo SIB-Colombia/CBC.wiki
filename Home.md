@@ -1,3 +1,4 @@
-1. Install the [ZenHub extension](https://www.zenhub.io/open-source) (only Firefox or Chrome) for open source projects.
+##¿Cómo documentar en este proyecto?
 
-2. Read the [Issues - How to?](https://github.com/SIB-Colombia/CBC/wiki/Issues) pages.
+1. Instale la [extensión de ZenHub](https://www.zenhub.io/open-source) para GitHub.
+2. Los tableros de ZenHub se basan en los _issues_, documéntelos en el [repositorio correspondiente](https://github.com/SIB-Colombia/CBC/wiki/Repositories) y siga los [lineamientos establecidos](https://github.com/SIB-Colombia/CBC/wiki/Issues).
